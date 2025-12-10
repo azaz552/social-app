@@ -1,0 +1,139 @@
+/* App.css */
+
+/* Body général */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #e3f2fd; /* fond bleu clair */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  color: #333;
+}
+
+/* Conteneur principal */
+div {
+  width: 90%;
+  max-width: 700px;
+  background-color: #ffffff;
+  padding: 30px;
+  margin-top: 50px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Titres */
+h1 {
+  text-align: center;
+  color: #1976d2; /* bleu foncé */
+  margin-bottom: 25px;
+  font-size: 2.5rem;
+}
+
+/* Formulaire */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, textarea, select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #90caf9; /* bleu clair */
+  font-size: 1rem;
+  width: 100%;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* Boutons */
+button {
+  background-color: #1976d2;
+  border: none;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #2196f3;
+  transform: scale(1.05);
+}
+
+/* Cartes des posts */
+.post-card {
+  border: 1px solid #90caf9;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  background-color: #e3f2fd;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.post-card:hover {
+  background-color: #bbdefb;
+  transform: translateY(-3px);
+}
+
+/* Header du post */
+.post-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.post-header img {
+  border-radius: 50%;
+  margin-right: 10px;
+  width: 50px;
+  height: 50px;
+}
+
+/* Footer du post (likes / dislikes / commentaire) */
+.post-footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.post-footer button {
+  padding: 6px 12px;
+  font-size: 0.9rem;
+}
+
+/* Liste des commentaires */
+.comments-list {
+  margin-top: 10px;
+  padding-left: 20px;
+}
+
+.comments-list li {
+  margin-bottom: 5px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  div {
+    padding: 20px;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+  .post-header img {
+    width: 40px;
+    height: 40px;
+  }
+  button {
+    padding: 6px 10px;
+    font-size: 0.9rem;
+  }
+}
